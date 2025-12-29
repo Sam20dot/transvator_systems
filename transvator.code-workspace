@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../../../../transvator"
+		},
+		{
+			"name": "doorTest",
+			"path": "../doorTest"
+		},
+		{
+			"name": "tranvator",
+			"path": "."
+		}
+	],
+	"settings": {}
+}
